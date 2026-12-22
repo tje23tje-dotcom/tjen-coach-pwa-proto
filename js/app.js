@@ -40,7 +40,20 @@ function applyTheme(theme) {
   if (metaTheme) {
     metaTheme.setAttribute('content', theme === 'dark' ? '#111613' : '#f5ede3');
   }
+
+  const brandLogo = document.getElementById('brandLogo');
+  if (brandLogo) {
+    brandLogo.src = theme === 'dark'
+      ? './tjen-line-white.jpeg'
+      : './tjen-line-black.jpeg';
+  }
 }
+const brandLogo = document.getElementById('brandLogo');
+  if (brandLogo) {
+    brandLogo.src = theme === 'dark'
+      ? './tjen-line-white.jpeg'
+      : './tjen-line-black.jpeg';
+  }
 
 function renderJournalView(container) {
   const logs = getWorkoutLogs();
