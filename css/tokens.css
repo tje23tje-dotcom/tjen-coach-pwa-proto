@@ -1,0 +1,32 @@
+/* Design Tokens: Warm Nude, Forest Green & Warm Mustard (Light & Dark) */
+:root {
+  --bg-page: #f5ede3;          /* Warm Nude */
+  --bg-surface: #fbf7f2;       /* Linen terang */
+  --bg-elevated: #efe4d6;
+  --text-primary: #1b2a21;
+  --text-secondary: #4e5e54;
+  --border-subtle: rgba(27, 42, 33, 0.12);
+
+  --accent-primary: #234d36;     /* Forest Green */
+  --accent-primary-text: #ffffff;
+  --accent-secondary: #d49b27;   /* Warm Mustard */
+  --accent-secondary-text: #1b2a21;
+
+  --radius-card: 16px;
+  --radius-btn: 12px;
+  --tap-min: 44px;
+}
+
+[data-theme="dark"] {
+  --bg-page: #111613;
+  --bg-surface: #18211b;
+  --bg-elevated: #212c25;
+  --text-primary: #f4efe8;
+  --text-secondary: #a9b6ae;
+  --border-subtle: rgba(244, 239, 232, 0.12);
+
+  --accent-primary: #3b7a57;
+  --accent-primary-text: #ffffff;
+  --accent-secondary: #e0a938;
+  --accent-secondary-text: #111613;
+}
