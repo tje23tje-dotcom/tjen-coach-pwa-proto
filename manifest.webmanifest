@@ -10,20 +10,14 @@
   "theme_color": "#234d36",
   "icons": [
     {
-      "src": "./icons/icon-192.png",
+      "src": "./Tjen-line-black.jpeg",
       "sizes": "192x192",
-      "type": "image/png"
+      "type": "image/jpeg"
     },
     {
-      "src": "./icons/icon-512.png",
+      "src": "./Tjen-line-black.jpeg",
       "sizes": "512x512",
-      "type": "image/png"
-    },
-    {
-      "src": "./icons/icon-512-maskable.png",
-      "sizes": "512x512",
-      "type": "image/png",
-      "purpose": "maskable"
+      "type": "image/jpeg"
     }
   ]
 }
