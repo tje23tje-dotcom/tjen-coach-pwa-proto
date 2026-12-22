@@ -23,19 +23,39 @@
     .app-shell {
       max-width: 720px;
       margin: 0 auto;
-      padding: 20px 16px 40px;
+      padding: 20px 16px 48px;
     }
     .top-bar {
       display: flex;
       align-items: center;
       justify-content: space-between;
       gap: 12px;
-      margin-bottom: 20px;
+      margin-bottom: 16px;
     }
     .brand-title {
       margin: 0;
       font-size: 1.25rem;
       font-weight: 700;
+    }
+    .tab-bar {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+      margin-bottom: 16px;
+    }
+    .tab-btn {
+      min-height: var(--tap-min);
+      border-radius: var(--radius-btn);
+      border: 1px solid var(--border-subtle);
+      background: var(--bg-surface);
+      color: var(--text-secondary);
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .tab-btn.is-active {
+      background: var(--accent-primary);
+      color: var(--accent-primary-text);
+      border-color: transparent;
     }
     .btn {
       min-height: var(--tap-min);
@@ -62,6 +82,36 @@
       padding: 18px;
       margin-bottom: 14px;
     }
+    .field {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      margin-bottom: 12px;
+    }
+    .field label {
+      font-size: 0.875rem;
+      font-weight: 600;
+      color: var(--text-secondary);
+    }
+    .field input {
+      min-height: var(--tap-min);
+      padding: 10px 12px;
+      border-radius: 10px;
+      border: 1px solid var(--border-subtle);
+      background: var(--bg-elevated);
+      color: var(--text-primary);
+      font-size: 1rem;
+    }
+    .list-item {
+      padding: 12px;
+      border-radius: 12px;
+      background: var(--bg-elevated);
+      margin-top: 10px;
+    }
+    .muted {
+      color: var(--text-secondary);
+      font-size: 0.875rem;
+    }
   </style>
 </head>
 <body>
@@ -71,14 +121,12 @@
       <button id="themeToggle" class="btn btn-secondary" type="button">Mode Gelap</button>
     </header>
 
-    <main id="appRoot">
-      <section class="card">
-        <p style="margin: 0 0 12px; color: var(--text-secondary);">
-          Prototipe struktur baru sudah aktif. Langkah berikutnya kita pisahkan gaya layout, data latihan, dan logika aplikasi.
-        </p>
-        <button class="btn btn-primary" type="button">Siap Lanjut</button>
-      </section>
-    </main>
+    <nav class="tab-bar" aria-label="Navigasi utama">
+      <button id="tabJournal" class="tab-btn is-active" type="button">Jurnal Latihan</button>
+      <button id="tabClients" class="tab-btn" type="button">PT Clients</button>
+    </nav>
+
+    <main id="appRoot"></main>
   </div>
 
   <script type="module" src="./js/app.js"></script>
