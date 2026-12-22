@@ -44,8 +44,8 @@ function applyTheme(theme) {
   const brandLogo = document.getElementById('brandLogo');
   if (brandLogo) {
     brandLogo.src = theme === 'dark'
-      ? './tjen-line-white.jpeg'
-      : './tjen-line-black.jpeg';
+      ? './Tjen-line-white.jpeg'
+      : './Tjen-line-black.jpeg';
   }
 }
 const brandLogo = document.getElementById('brandLogo');
