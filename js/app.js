@@ -48,12 +48,6 @@ function applyTheme(theme) {
       : './Tjen-line-black.jpeg';
   }
 }
-const brandLogo = document.getElementById('brandLogo');
-  if (brandLogo) {
-    brandLogo.src = theme === 'dark'
-      ? './tjen-line-white.jpeg'
-      : './tjen-line-black.jpeg';
-  }
 
 function renderJournalView(container) {
   const logs = getWorkoutLogs();
